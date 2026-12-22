@@ -1,0 +1,36 @@
+name: Issue Triage
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  welcome-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post triage reply on new issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const labels = (issue.labels || []).map(l => l.name);
+            const isBug = labels.includes('bug');
+
+            const body = isBug
+              ? `Thanks for opening this bug report, @${issue.user.login}! 👋\n\n` +
+                `Quick checklist while we look into this:\n` +
+                `- Make sure you are launching **\`Super Galaxy Squadron EX Turbo.exe\`** directly (not \`Super Galaxy Squadron EX.exe\`).\n` +
+                `- If you built from source, confirm \`mod/build/apply_log.txt\` shows **\`failed: 0\`**.\n` +
+                `- If there was a crash popup, please make sure the full error text or a screenshot is included above.`
+              : `Thanks for the suggestion, @${issue.user.login}! 👋\n\n` +
+                `I'll review this idea.`;
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issue.number,
+              body
+            });

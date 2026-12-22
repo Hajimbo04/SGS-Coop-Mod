@@ -1,0 +1,53 @@
+name: Bug Report
+description: Report a crash, gameplay bug, or UI issue in the Co-op Mod
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please fill in the details below so I can reproduce and fix it.
+  - type: input
+    id: version
+    attributes:
+      label: Mod Version
+      description: Which version are you using? (e.g. v1.0)
+      placeholder: v1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Game Mode
+      options:
+        - 2P CO-OP (Arcade)
+        - 2P CO-OP (Endless)
+        - 2P CO-OP (Boss Rush)
+        - 2P CO-OP (Hardcore)
+        - 1P SOLO
+    validations:
+      required: true
+  - type: input
+    id: controllers
+    attributes:
+      label: Input Setup
+      description: What controllers / keyboard layout were Player 1 and Player 2 using?
+      placeholder: "P1: Keyboard, P2: Xbox Controller (Gamepad 2)"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: What happened right before the bug or crash?
+      placeholder: |
+        1. Start Endless in 2P CO-OP
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: error_log
+    attributes:
+      label: Error Message / apply_log.txt (if applicable)
+      description: Paste any GameMaker crash popup text or the end of `mod/build/apply_log.txt`.
+      render: text

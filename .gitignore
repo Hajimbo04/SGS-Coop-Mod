@@ -1,0 +1,34 @@
+# ---- Game files (copyrighted, never commit) ----
+/mod/
+/game/
+/run/
+/code/
+/code.zip
+
+# Any game binaries or assets, wherever they end up
+*.win
+*.dat
+*.ogg
+*.exe
+*.dll
+steam_appid.txt
+
+# ---- Build output ----
+/mod/build/
+/mod/bundles/
+
+# ---- Archives and scratch ----
+/docs/
+/pics/
+*.zip
+*.7z
+*.rar
+*.tmp
+*.bak
+
+# ---- OS / editor noise ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vs/
+.vscode/
