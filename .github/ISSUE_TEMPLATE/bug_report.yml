@@ -46,8 +46,7 @@ body:
     validations:
       required: true
   - type: textarea
-    id: error_log
+    id: extra
     attributes:
-      label: Error Message / apply_log.txt (if applicable)
-      description: Paste any GameMaker crash popup text or the end of `mod/build/apply_log.txt`.
-      render: text
+      label: Error message or screenshot (optional)
+      description: If the game showed an error popup, paste the text. Screenshots or clips of the bug are welcome too.

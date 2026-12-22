@@ -21,9 +21,9 @@ jobs:
 
             const body = isBug
               ? `Thanks for opening this bug report, @${issue.user.login}! 👋\n\n` +
-                `Quick checklist while we look into this:\n` +
+                `Quick checklist while I look into this:\n` +
                 `- Make sure you are launching **\`Super Galaxy Squadron EX Turbo.exe\`** directly (not \`Super Galaxy Squadron EX.exe\`).\n` +
-                `- If you built from source, confirm \`mod/build/apply_log.txt\` shows **\`failed: 0\`**.\n` +
+                `- Make sure you ran **\`Install_Coop_Mod.bat\`** and selected the correct \`Super Galaxy Squadron\` folder.\n` +
                 `- If there was a crash popup, please make sure the full error text or a screenshot is included above.`
               : `Thanks for the suggestion, @${issue.user.login}! 👋\n\n` +
                 `I'll review this idea.`;
