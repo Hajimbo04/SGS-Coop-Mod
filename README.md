@@ -62,10 +62,10 @@ If you find any bugs, crashes, or have an idea for a feature, feel free to open 
 ## Credits
 
 - **Original Game:** [Super Galaxy Squadron EX Turbo](https://store.steampowered.com/app/345860/Super_Galaxy_Squadron_EX_Turbo) by **Synset**, published by **[New Blood Interactive](https://store.steampowered.com/publisher/NewBlood)**.
-- **Modding & Patching Tools:** The mod was made with [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool) and is installed with [xdelta](https://github.com/jmacd/xdelta).
+- **Modding & Patching Tools:** The mod was made with [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool) and is installed with [xdelta](https://github.com/jmacd/xdelta). `xdelta3.exe` is included in the release ZIP under its own license.
 
 ## License
 
-This repository uses the **MIT License** for the documentation and other original files in it.
+The documentation and other original files in this repository are released under the **MIT License**.
 
-> **Note:** The mod is shared as a binary patch (`xdelta`) that works only on a legitimate copy of the game, so no original game files or game code are included here. The MIT License covers only the files created for this project. All original game assets, characters, music, and base code belong to **Synset** and **New Blood Interactive**.
+> **Note:** This is an unofficial fan mod and is not affiliated with or endorsed by **Synset** or **New Blood Interactive**. It is shared as an `xdelta` patch that contains only the changes and needs your own copy of the game to work. No game files are included. All original game assets, characters, music, and code belong to **Synset** and **New Blood Interactive**, and the MIT License does not cover them.
